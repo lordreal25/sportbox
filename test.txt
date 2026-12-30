@@ -1,2 +1,2 @@
-logi: admin
+login: admin
 password: admin
